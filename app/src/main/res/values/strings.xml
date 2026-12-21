@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Мой лаунчер</string>
+    <string name="settings">Настройки</string>
+    <string name="launch_error">Не удалось открыть</string>
+</resources>
